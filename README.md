@@ -13,3 +13,7 @@
 ## Правила
 
 - `rules/` — правила PM для контенту
+
+## Бот «Живиця»
+
+- `zhyvytsia-bot/` — код Telegram-бота «Живиця» (див. `zhyvytsia-bot/README.md`)
